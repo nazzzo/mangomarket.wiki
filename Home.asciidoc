@@ -1,0 +1,20 @@
+Welcome to the mangomarket wiki!
+
+.env
+
+<br>
+
+
+PORT=3005
+HOST=localhost
+REDIRECT_HOST=localhost
+REDIRECT_PORT=3000
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=
+DB_PASSWORD=
+DB_DATABASE=mangomarket
+MAIL_USER=G메일 아이디
+MAIL_USERPW=G메일 패스워드
+IMGPORT=3005
+SALT=0771a6432b7fbf477cead25d154988d2
